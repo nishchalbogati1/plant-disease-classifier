@@ -79,7 +79,7 @@ Run the tests with `python -m pytest`.
 ## Limitations and next steps
 
 - It knows only these ten classes, and gives one of them for any picture, even one that isn't a tomato leaf.
-- Its confidence can be high when it is wrong.
+- Its confidence can be high when it is wrong. When I uploaded a photo of green mangoes, it answered "Late blight" with 99% confidence. It has no way to say that a photo isn't a tomato leaf.
 - Next steps: test on field photos, train on leaves with the background removed or replaced, and add a way to reject photos that aren't tomato leaves.
 
 This is a learning project, not a tool for diagnosing crops.
