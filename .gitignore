@@ -1,0 +1,9 @@
+# Dataset (about 300 MB, see README)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
