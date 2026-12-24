@@ -1,0 +1,75 @@
+{
+  "Bacterial spot": {
+    "precision": 0.922077922077922,
+    "recall": 0.9403973509933775,
+    "f1-score": 0.9311475409836065,
+    "support": 151.0
+  },
+  "Early blight": {
+    "precision": 0.9041095890410958,
+    "recall": 0.868421052631579,
+    "f1-score": 0.8859060402684564,
+    "support": 152.0
+  },
+  "Late blight": {
+    "precision": 0.7928994082840237,
+    "recall": 0.8933333333333333,
+    "f1-score": 0.8401253918495298,
+    "support": 150.0
+  },
+  "Leaf mold": {
+    "precision": 0.8881987577639752,
+    "recall": 0.9930555555555556,
+    "f1-score": 0.9377049180327869,
+    "support": 144.0
+  },
+  "Septoria leaf spot": {
+    "precision": 1.0,
+    "recall": 0.7171052631578947,
+    "f1-score": 0.8352490421455939,
+    "support": 152.0
+  },
+  "Spider mites": {
+    "precision": 0.8192090395480226,
+    "recall": 0.9539473684210527,
+    "f1-score": 0.8814589665653495,
+    "support": 152.0
+  },
+  "Target spot": {
+    "precision": 0.9635036496350365,
+    "recall": 0.8516129032258064,
+    "f1-score": 0.9041095890410958,
+    "support": 155.0
+  },
+  "Yellow leaf curl virus": {
+    "precision": 0.9545454545454546,
+    "recall": 0.9130434782608695,
+    "f1-score": 0.9333333333333333,
+    "support": 161.0
+  },
+  "Mosaic virus": {
+    "precision": 0.7945205479452054,
+    "recall": 0.9508196721311475,
+    "f1-score": 0.8656716417910447,
+    "support": 61.0
+  },
+  "Healthy": {
+    "precision": 1.0,
+    "recall": 0.9869281045751634,
+    "f1-score": 0.993421052631579,
+    "support": 153.0
+  },
+  "accuracy": 0.9035639412997903,
+  "macro avg": {
+    "precision": 0.9039064368840736,
+    "recall": 0.906866408228578,
+    "f1-score": 0.9008127516642375,
+    "support": 1431.0
+  },
+  "weighted avg": {
+    "precision": 0.911603331544259,
+    "recall": 0.9035639412997903,
+    "f1-score": 0.903180975036664,
+    "support": 1431.0
+  }
+}
