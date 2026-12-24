@@ -1,0 +1,14 @@
+Test photos from the PlantVillage dataset (Hughes, Salathe and Mohanty), CC BY-SA 3.0.
+https://github.com/spMohanty/PlantVillage-Dataset
+Chosen at random, one per class. Files are unchanged apart from the name.
+
+examples/bacterial_spot.jpg  <-  Tomato___Bacterial_spot/52a7b480-2795-4a77-b301-1df31e4e4718___GCREC_Bact.Sp 6118.JPG
+examples/early_blight.jpg  <-  Tomato___Early_blight/a278a40a-bb25-4210-b646-2d232245851a___RS_Erly.B 7719.JPG
+examples/late_blight.jpg  <-  Tomato___Late_blight/8edb3824-bc6b-48a6-b659-ae29c9754274___GHLB2 Leaf 103.JPG
+examples/leaf_mold.jpg  <-  Tomato___Leaf_Mold/3dfdf4dd-b2de-4a98-a288-2031bcebba2a___Crnl_L.Mold 8868.JPG
+examples/septoria_leaf_spot.jpg  <-  Tomato___Septoria_leaf_spot/4f45a4b4-342b-4422-87b9-8386a6801ba1___JR_Sept.L.S 2566.JPG
+examples/spider_mites.jpg  <-  Tomato___Spider_mites Two-spotted_spider_mite/84399e4f-1c78-4e26-8e7b-961ee21fa3c2___Com.G_SpM_FL 1586.JPG
+examples/target_spot.jpg  <-  Tomato___Target_Spot/7081bcb5-c382-4aaa-9052-400b8d642a5d___Com.G_TgS_FL 9693.JPG
+examples/yellow_leaf_curl_virus.jpg  <-  Tomato___Tomato_Yellow_Leaf_Curl_Virus/f01b88f7-45ec-4e6c-b298-6af3f3652436___UF.GRC_YLCV_Lab 02299.JPG
+examples/mosaic_virus.jpg  <-  Tomato___Tomato_mosaic_virus/f6c12455-7dce-40b2-9d33-36bff9caa4ea___PSU_CG 2192.JPG
+examples/healthy.jpg  <-  Tomato___healthy/08c1c1e5-bb78-44d5-b46f-a86386c0ef3b___RS_HL 0063.JPG
